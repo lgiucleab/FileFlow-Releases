@@ -3,6 +3,30 @@
     <channel>
         <title>FileFlow</title>
         <item>
+            <title>1.0.4</title>
+            <pubDate>Mon, 30 Nov 2026 00:16:25 +0100</pubDate>
+            <link>https://github.com/lgiucleab/FileFlow-Releases</link>
+            <sparkle:version>1.0.4</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[
+### Added
+
+- **An "Update to …" button in the toolbar** when a new version is out. The daily check no
+  longer opens a window by itself: the button appears, and choosing it shows what changed and
+  installs the update, then relaunches. FileFlow › Check for Updates… still checks at once.
+
+### Changed
+
+- **The file lists are macOS's own inset lists**: rounded selection, blue in the list you are
+  working in and grey in the others, as in Finder. The coloured line under the active pane's
+  header is gone; the selection shows where the keyboard is.
+- **The item count and free space are centred under each list**, as in Finder's status bar.
+
+]]></description>
+            <enclosure url="https://github.com/lgiucleab/FileFlow-Releases/releases/download/v1.0.4/FileFlow-1.0.4.dmg" length="16971468" type="application/octet-stream" sparkle:edSignature="SkErSLRs+gp4ey2PzjI+uqKs3X83Op0Msz2ztL+j/Tom5DhbrPXMycGmZOSUCgP2as19Mzhorn7Cicb8uDi8Ag=="/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Mon, 30 Nov 2026 00:03:44 +0100</pubDate>
             <link>https://github.com/lgiucleab/FileFlow-Releases</link>
@@ -50,34 +74,6 @@ The first part of the Apple-native refactor: FileFlow now uses macOS's own contr
 
 ]]></description>
             <enclosure url="https://github.com/lgiucleab/FileFlow-Releases/releases/download/v1.0.2/FileFlow-1.0.2.dmg" length="17012429" type="application/octet-stream" sparkle:edSignature="JsN7RIaMKuhFBwAKy5zW/RH5kd6a8u7GeP/ScPuVXfXdo9UQGCpzr51avWeAVAor/1UU/FCxigFeKEc7XGmODA=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Thu, 12 Nov 2026 11:35:31 +0100</pubDate>
-            <link>https://github.com/lgiucleab/FileFlow-Releases</link>
-            <sparkle:version>1.0.1</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[
-FileFlow now updates itself.
-
-### Added
-
-- **Updates without the installer.** FileFlow › Check for Updates… looks for a new version and,
-  when there is one, shows what changed and installs it with one click, then relaunches.
-  The first time FileFlow opens it asks whether to check by itself once a day; Settings ›
-  General has the switch and a Check for Updates button.
-- Every update is signed, and FileFlow refuses one whose signature does not match the key built
-  into it, or that was signed by someone else. A check sends nothing about this Mac.
-- Versions are published at github.com/lgiucleab/FileFlow-Releases.
-
-### Note
-
-- 1.0.0 cannot update itself: install 1.0.1 from its disk image once, and later versions arrive
-  by themselves.
-
-]]></description>
-            <enclosure url="https://github.com/lgiucleab/FileFlow-Releases/releases/download/v1.0.1/FileFlow-1.0.1.dmg" length="16988889" type="application/octet-stream" sparkle:edSignature="5WFAdK7T287N1KTXAdqw9eMS6SrykNvvm/T7Xn8HayuaapPOnij37IHVHDX8Xh04fPas0qY6KVbnwoivs/+EDQ=="/>
         </item>
     </channel>
 </rss>
