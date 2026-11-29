@@ -3,6 +3,33 @@
     <channel>
         <title>FileFlow</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Mon, 30 Nov 2026 00:03:44 +0100</pubDate>
+            <link>https://github.com/lgiucleab/FileFlow-Releases</link>
+            <sparkle:version>1.0.3</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[
+The first part of the Apple-native refactor: FileFlow now uses macOS's own controls and colours.
+
+### Changed
+
+- **The toolbar is the system's.** The window's title names the pane being worked in, with the
+  server under it; the transfers and terminal buttons sit in one group, then Connect, and the
+  search field filters the pane being worked in (⌘F). Nothing is measured by hand any more, so
+  the toolbar no longer misplaces itself as the window is resized.
+- **The sidebar is the system's translucent sidebar**, no longer painted grey.
+- **Buttons, fields and pickers are macOS's own** in every sheet, popover and bar.
+- **Colours come from macOS**: they follow light and dark, your accent colour, Increase Contrast
+  and Reduce Transparency exactly as the system's own apps do. Text that macOS draws too faint
+  for WCAG AA is darkened just enough to read.
+- The list and tree buttons left the toolbar; View › as List and as Tree (and their shortcuts)
+  remain.
+
+]]></description>
+            <enclosure url="https://github.com/lgiucleab/FileFlow-Releases/releases/download/v1.0.3/FileFlow-1.0.3.dmg" length="16963826" type="application/octet-stream" sparkle:edSignature="nC43Y89bu7jhRBfgTrCJWUChWAv/jXwdxE9CGz7EIYXI48PcJ8JH+khgqejwUyQLrSxFSa9ixvtAfL4T/OrYBA=="/>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Tue, 17 Nov 2026 16:36:44 +0100</pubDate>
             <link>https://github.com/lgiucleab/FileFlow-Releases</link>
